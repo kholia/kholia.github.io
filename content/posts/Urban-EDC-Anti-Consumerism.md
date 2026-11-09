@@ -36,8 +36,8 @@ EDC should be boring, not aspirational.
 
 Scenario: I usually travel in the city by a car / Uber car these days. I often
 walk in `Peth` areas. I travel around by train and flights. I visit shopping
-malls, ISKCON centers which often do NOT allow lighters, knives, and similar
-stuff.
+malls, sometimes ISKCON centers which often do NOT allow lighters, knives, and
+similar stuff.
 
 Worst situation(s): Stuck on the way somewhere ('traffic jams'), Minor accident
 / slip.
@@ -53,7 +53,7 @@ Here is my Urban (City) EDC list:
 
 - Spare mobile phone with a SIM in backpack
 
-- Sunglasses
+- Cheap sunglasses - 3M safety glasses these days - cheap and cheerful
 
 - Cap
 
@@ -81,7 +81,9 @@ Here is my Urban (City) EDC list:
 
 - Mouth freshner (chewing gums)
 
-- Charged BaoFeng radio (for fun and experiments, not for 'emergency')
+- Charged `BaoFeng Mini` radio (for fun and experiments, not for 'emergency')
+
+  Yes - it does APRS natively now (December, 2026)!
 
 - Pen + small notebook (cheap Hauser ball point, from DMart)
 
@@ -93,7 +95,14 @@ Here is my Urban (City) EDC list:
 
 - Small roll of tape
 
+- Sofirn SC18 torch - 18650-based with USB-C charging - I often walk in dark / dim areas
+
 - Tracking -> boAt TAG (Google FindMy) + Apple AirTag (quite fun and practical)
 
 If it doesn't solve a real problem in your actual day, it probably doesn't
 belong in your pocket (or backpack).
+
+These days a `DMM` or a screw-driver is more often needed than 'emergency warm
+clothing' - life is awesome ;)
+
+![Boring cute bag](/images/ISKCON-Himalayan-Bag-1.jpg)
